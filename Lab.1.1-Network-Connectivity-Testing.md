@@ -14,6 +14,6 @@ _Lab 1-1 - Network Connectivity testing|_
 ### Network Discovery Lab Part 2
                   
 ### The link for the lab will be posted as a Microsoft word and could be opened since it had images that couldn't be viewed.
-[castillo_Lab.1.1 Network Connectivity Testing  (1).docx](https://github.com/lorena-castillo/Network-150_SP23/files/10491883/castillo_Lab.1.1.Network.Connectivity.Testing.1.docx)
- will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document.)
 
+
+[castillo_Lab.1.1 Network Connectivity Testing .docx](https://github.com/lorena-castillo/Network-150_SP23/files/10512397/castillo_Lab.1.1.Network.Connectivity.Testing.docx)
