@@ -33,3 +33,9 @@ b. Did the same for PC1
 ![image](https://user-images.githubusercontent.com/90153977/214928840-3b5d2595-1bdd-40ea-84ff-ff37d67d947c.png)
 
 
+
+
+![image](https://user-images.githubusercontent.com/90153977/214962122-67fd0b9d-cf39-44c6-beb2-cb05a16d2302.png)
+
+
+
