@@ -34,6 +34,7 @@ b. Did the same for PC1
 _SUBMIT: A screenshot of the PC0 terminal window showing a successful ping of PC1 (2 Points)_
 
 _Tech Journal adds link here. (5 points_)
+[Castillo_Journal_Chpt1](https://github.com/lorena-castillo/Network-150_SP23/wiki/Castillo_Lecture_Journal_Chpt1)
 
 ![image](https://user-images.githubusercontent.com/90153977/214928840-3b5d2595-1bdd-40ea-84ff-ff37d67d947c.png)
 
