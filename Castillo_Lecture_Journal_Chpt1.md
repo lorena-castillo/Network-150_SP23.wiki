@@ -13,7 +13,7 @@ Deterministic - a type of network in which access to the network is provided at 
 
 
 > Token Ring Hub- A hub that manages the passion of the token in a  token Ring Network 
-The Bus  topology - a system in which the computer share the media (coaxial cable) fro data transmission , the coaxial cable[thinNet] is a networking cable that help transfer data 
+The Bus  topology - a system in which the computer share the media (coaxial cable) for data transmission , the coaxial cable[thinNet] is a networking cable that help transfer data 
 
 > The Star topology : The most common network topology in LANs ,where all networking devices connect to a central switch/ hub 
 Hub - device that broadcast the data it receives to all  devices connected to it’s port  
