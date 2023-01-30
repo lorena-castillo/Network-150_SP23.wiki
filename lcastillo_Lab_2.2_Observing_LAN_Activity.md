@@ -6,6 +6,7 @@ Lorena Castillo |1/30/2023
 ## Lab 2-2 - Observing LAN Activity:
 
 
-[Castillo_Lab.2.2.docx](https://github.com/lorena-castillo/Network-150_SP23/files/10538941/Castillo_Lab.2.2.docx)
 
 
+
+[text_file.docx](https://github.com/lorena-castillo/Network-150_SP23/files/10538986/text_file.docx)
