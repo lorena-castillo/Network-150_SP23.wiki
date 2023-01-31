@@ -1,6 +1,6 @@
 Lorena Castillo |1/30/2023
 |NET-150
-|Professor Ginter 
+ 
 
 
 ## Lab 2-2 - Observing LAN Activity:
