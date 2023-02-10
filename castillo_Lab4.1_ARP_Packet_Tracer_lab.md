@@ -15,4 +15,4 @@ In this lab, you will use Packet Tracer to simulate a small network consisting o
 
                           The Lab doc will be followed on the bottom on this page
 
-[packt tracer .docx](https://github.com/lorena-castillo/Network-150_SP23/files/10703943/packt.tracer.docx)
+### [packt tracer .docx](https://github.com/lorena-castillo/Network-150_SP23/files/10703943/packt.tracer.docx)
