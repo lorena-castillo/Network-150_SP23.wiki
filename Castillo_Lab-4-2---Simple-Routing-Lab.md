@@ -9,7 +9,7 @@ Recognize the role of the default gateway
 
 
 
-[Lab 4-2 - Simple Routing Lab.docx](https://github.com/lorena-castillo/Network-150_SP23/files/10731630/Lab.4-2.-.Simple.Routing.Lab.docx)
+## [Lab 4-2 - Simple Routing Lab.docx](https://github.com/lorena-castillo/Network-150_SP23/files/10731630/Lab.4-2.-.Simple.Routing.Lab.docx)
 
 
 
