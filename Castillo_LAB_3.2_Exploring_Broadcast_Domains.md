@@ -12,4 +12,6 @@ II. Examine both sides of a ping
 III:  Capture both sides of the ping request
 
 
-Deliverable 6: [_Castillo_Lorena_PreLab_Work.docx](https://github.com/lorena-castillo/Network-150_SP23/files/10580401/_Castillo_Lorena_PreLab_Work.docx)
+Deliverable 6: 
+[LAB_3.2_Exploring_Broadcast_Domains.odt](https://github.com/lorena-castillo/Network-150_SP23/files/10805057/LAB_3.2_Exploring_Broadcast_Domains.odt)
+
