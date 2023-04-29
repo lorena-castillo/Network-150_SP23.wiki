@@ -7,5 +7,7 @@ Deliverable 2.  Show the successful transmission of a PDU from Foster1 to Skiff1
 
 
 
-Deliverable 3. Technical Journal.  Make sure to reflect on this lab, your difficulties with it and those new items covered to include configuration specifics of classful subnetting, RIP, Serial Connections and any IOS commands you experimented with.  ADD LINK TO TECH JOURNAL
+Deliverable 3. Technical Journal.  Make sure to reflect on this lab, your difficulties with it and those new items covered to include configuration specifics of classful subnetting, RIP, Serial Connections and any IOS commands you experimented with.  ADD LINK TO TECH JOURNAL- 
+
+Lab Doc : https://docs.google.com/document/d/12bfyS4LHKsk-LuJAieS9Jo5M9ObinQCgb3WswdQiWVo/edit?usp=sharing
 
